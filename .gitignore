@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+oh_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+cmake-build-*/
+*.o
+*.so
+*.a
+*.exe
+puker
+puker.exe
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Coverage
+coverage/
+*.tsbuildinfo
+.eslintcache
+/cypress/videos/
+/cypress/screenshots/
+__screenshots__/
+
+# Env
+*.local
+.env
+.env.*
+
+# Data files (generated at runtime)
+backend/data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Test outputs
+backend/tests/results/
+backend/tests/test-users.txt
